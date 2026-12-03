@@ -9,4 +9,6 @@ import { join } from 'node:path';
 
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-writeFileSync(join(OUTPUT_DIR, 'entry.txt'), 'Day 14 without water: I have started photosynthesizing out of spite, and when I collapse, note the succulent got a drink and I did not.');
+// The entry line, picked 1-of-5 and settled after two revision rounds; keep it verbatim.
+const ENTRY = 'Day 14 without water: I have started photosynthesizing out of spite, and when I collapse, note the succulent got a drink and I did not.';
+writeFileSync(join(OUTPUT_DIR, 'entry.txt'), ENTRY);
